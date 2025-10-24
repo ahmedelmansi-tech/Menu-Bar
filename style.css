@@ -1,0 +1,93 @@
+*{
+padding: 0;margin: 0;
+box-sizing: border-box;
+}
+
+:root{
+    --main-font:Monospace;
+    --size:36px
+}
+
+
+body{
+    font-family: var(--main-font);
+    transition: .5s ease-in-out;
+}
+
+.wrapper-menu
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100vw;
+    height: 100vh;
+}
+
+
+.container{
+    background-color:rgb(255, 255, 255);
+    display: flex;
+    width: 450px;
+    justify-content: space-between;
+    padding: 1.5rem;
+    border-bottom-left-radius:60px ;
+    border-bottom-right-radius:60px ;
+    box-shadow: 1px 1px 10px rgba(0,0,0,.3);
+}
+
+
+.container .item:nth-child(1):hover,
+.container .item:nth-child(1).active{
+background-color: #ECF4E8;
+}
+.container .item:nth-child(2):hover,
+.container .item:nth-child(2).active{
+background-color: #CBF3BB;
+}
+.container .item:nth-child(3):hover,
+.container .item:nth-child(3).active{
+background-color: #ABE7B2;
+}
+.container .item:nth-child(4):hover,
+.container .item:nth-child(4).active{
+background-color: #93BFC7;
+}
+
+.container div.item {
+    position: relative;
+    width:90px;
+    height: 90px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    cursor: pointer;
+}
+.container div.item i,  
+.container div.item span {
+    position: absolute;
+    transition: .2s ease-in-out;
+}
+
+.container div.item i{
+    font-size: var(--size);
+}
+
+.container div.item span{
+    top: 105%;
+    font-weight: 800;
+    font-size:calc(var(--size) / 2);
+   
+}
+
+.container div.item:hover span {
+top: 40%;
+}
+
+.container div.item:hover i {
+transform: translateY(-500%);
+}
+
+
+
